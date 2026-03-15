@@ -1,0 +1,13 @@
+{
+    "version": 2,
+    "rewrites": [
+        {
+            "source": "/predict",
+            "destination": "/api"
+        },
+        {
+            "source": "/chat",
+            "destination": "/api"
+        }
+    ]
+}
